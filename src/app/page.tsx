@@ -20,30 +20,6 @@ export default function LoadingScreen() {
       </div>
 
       <div className="relative z-10 text-center">
-        <div className="mb-8">
-          <svg width="48" height="48" viewBox="0 0 48 48" fill="none" className="mx-auto">
-            <path
-              d="M24 4C24 4 8 14 8 24C8 34 24 44 24 44"
-              stroke="white"
-              strokeWidth="2"
-              strokeLinecap="round"
-            />
-            <path
-              d="M24 4C24 4 40 14 40 24C40 34 24 44 24 44"
-              stroke="white"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeOpacity="0.5"
-            />
-            <circle cx="24" cy="10" r="3" fill="white" />
-            <circle cx="16" cy="20" r="2.5" fill="white" />
-            <circle cx="32" cy="20" r="2.5" fill="white" strokeOpacity="0.5" />
-            <circle cx="14" cy="30" r="2.5" fill="white" />
-            <circle cx="34" cy="30" r="2.5" fill="white" strokeOpacity="0.5" />
-            <circle cx="24" cy="40" r="3" fill="white" strokeOpacity="0.5" />
-          </svg>
-        </div>
-
         <h1 className="text-3xl md:text-5xl font-light tracking-[0.3em] text-white mb-12 uppercase">
           Helix Data Analytics
         </h1>
